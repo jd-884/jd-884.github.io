@@ -1,75 +1,85 @@
-# jd-884.github.io
-# Hi, I'm Jaash Dhoka 👋
+# Hi, I'm Jaash Dhoka
 
-**Mechanical Engineering Student | Data Analytics & Quantitative Modelling | Aspiring Tech & Finance Innovator**  
+Mechanical Engineering Student | Data Analytics | Quantitative Modelling | Engineering, Technology & Finance
 
 📧 dhokajaash@gmail.com | 📞 +44 7876113214  
 [LinkedIn](https://www.linkedin.com/in/jaash-dhoka) | [GitHub](https://github.com/jd-884)
 
 ---
 
-## 🎓 Education
+## Education
 
-**University College London** – BEng Mechanical Engineering (Minor in Accounting & Finance)  
+**London School of Economics and Political Science (LSE)** – MSc Accounting and Data Analytics  
+*Excellence Scholarship (£20,000) | Sep 2026 – Aug 2027 | London, UK*  
+- Focus areas: Financial analytics, econometrics, machine learning, data strategy, corporate reporting
+
+**University College London (UCL)** – BEng Mechanical Engineering (Minor in Accounting & Finance)  
 *Predicted First Class Honours | Sep 2023 – Jun 2026 | London, UK*  
-- Goldsmids Prize for Academic Excellence (2nd in cohort) – Year 1: 86%, Year 2: 80%  
-- Key Modules: Software Engineering for Data Science, Web Development, Control & Instrumentation, Engineering Design, Thermo-fluid Dynamics, Materials & Failures, Accounting & Finance  
+- Goldsmid Prize for Academic Excellence (2nd in cohort)  
+- Year 1 Average: 86% | Year 2 Average: 80%  
+- Relevant Modules: Software Engineering for Data Science, Web Development, Control & Instrumentation, Thermo-fluid Dynamics, Engineering Design, Materials Failure, Accounting & Finance
 
-**Delhi Public School, Pune, India** – High School Diploma (A-Level Equivalent)  
+**Delhi Public School, Pune, India** – High School Diploma  
 *Apr 2020 – Jun 2022*  
-- Overall: 97.6%; Math 100% (A*), Chemistry 100% (A*), Physics 97% (A*), English 97% (A*), Computer Science 94% (A)  
+- Overall: 97.6%  
+- Mathematics 100%, Chemistry 100%, Physics 97%, English 97%, Computer Science 94%
 
 ---
 
-## 💼 Professional Experience
+## Experience
 
-**Julius Bär – Data Analytics & Quantitative Modelling Intern** *(Mumbai, India | Jul 2025 – Sep 2025)*  
-- Built Excel/Python models for 10-year multi-asset portfolio back-testing; applied Sharpe ratios, volatility, drawdowns → 3% alpha over benchmark  
-- Created ML segmentation models to classify 100+ investors into 5 behavioural/risk clusters  
-- Reduced data cleaning/preprocessing timelines by 90% (~10 min) using Python-SQL frameworks, visualised performance via Flask dashboards  
+**Julius Bär** – Data Analytics & Quantitative Modelling Intern  
+*Mumbai, India | Jul 2025 – Sep 2025*  
+- Built Python and Excel models for 10-year multi-asset portfolio back-testing using Sharpe ratio, volatility and drawdown metrics  
+- Generated ~3% alpha over benchmark across selected allocations  
+- Developed ML-based client segmentation models across 100+ investors into behavioural and risk clusters  
+- Automated data cleaning workflows using Python and SQL, reducing processing time by ~90%  
+- Built dashboards for portfolio monitoring and reporting
 
-**Industrial Metal Powders – Data Analyst & System Engineering Intern** *(Pune, India | May 2025 – Jul 2025)*  
-- Analysed 10 years of financial data, evaluating profitability, ROCE, ROA, DSCR, CAPEX  
-- Developed FX hedging scenarios → £250k+ savings, optimised treasury models, reduced expense ratios from 1.8% → 1%  
-- Built renewable energy investment models integrating IRR, payback, DSCR, and tax incentives  
+**Industrial Metal Powders** – Data Analyst & Systems Engineering Intern  
+*Pune, India | May 2025 – Jul 2025*  
+- Analysed 10 years of operational and financial performance including ROCE, ROA, DSCR and CAPEX trends  
+- Developed FX hedging scenarios contributing to £250k+ savings  
+- Built renewable energy investment models using IRR, payback and debt servicing metrics
 
-**JetSynthesys Inc – Data Analytics & ESG Research Intern** *(Pune, India | Jun 2024 – Aug 2024)*  
-- Evaluated £100k tech startup proposals, technical feasibility, market research & Excel-based financial models  
-- Produced 25-page AI/ESG technical report across 8 sectors  
+**JetSynthesys Inc** – Data Analytics & ESG Research Intern  
+*Pune, India | Jun 2024 – Aug 2024*  
+- Evaluated early-stage technology proposals through market, technical and financial analysis  
+- Produced sector research report covering AI and ESG opportunities across 8 industries
 
-**Incredible Additive Manufacturing – Data & Process Analytics Intern** *(Pune, India | Jun 2023 – Aug 2023)*  
-- Benchmarked AM machines, reduced defects (~15%), automated Excel reporting (~70% time saved)  
-
----
-
-## 🚀 Projects
-
-**F1 Pit Stop Strategy Simulator** – *Python | Streamlit | FastF1 | Plotly*  
-- Simulated tire wear, weather, safety car effects; interactive dashboards for strategy optimisation (~3–5s RMSE)  
-
-**Predictive Maintenance Tracker App** – *HTML | CSS | JS | Python*  
-- Forecast equipment failures, provide alerts, track downtime & cost; improved manufacturing reliability  
-
-**Cointegration-Based Pairs Trading & Portfolio Optimisation** – *Python | Flask | Pandas | NumPy*  
-- Built ML models for pairs trading, portfolio optimisation, back-testing with Markowitz & risk parity  
-
-**Human-Powered Submarine (UCL Project Manager)** – *MATLAB | Fusion 360 | ANSYS*  
-- Led cross-functional team of 20+, sponsorships secured, FEA/CFD optimisation, primary testing  
-
-**Topology-Optimised 3D Printed Orthopaedic Implants** – *Fusion 360 | ABAQUS | Python | ANSYS*  
-- Improved mechanical integrity, reduced material usage, tested lattices for implants  
-
-**NASA C-MAPSS Jet Engine Prognostics** – *Python | NumPy | Pandas | scikit-learn*  
-- Developing RNN & regression models to predict Remaining Useful Life; time-series forecasting  
+**Incredible Additive Manufacturing** – Data & Process Analytics Intern  
+*Pune, India | Jun 2023 – Aug 2023*  
+- Analysed production workflows and reduced defects by ~15%  
+- Automated reporting processes, saving ~70% manual time
 
 ---
 
-## 🛠 Skills
+## Projects
 
-**Programming & Web:** Python, SQL, MATLAB, Excel, HTML, CSS, JavaScript, Git, Flask, Dash  
-**Data Analysis & ML:** Regression, Classification, Clustering, Time-Series Forecasting, Feature Engineering, Backtesting  
-**Finance & Modelling:** Excel (DCF, LBO, Financial Modelling), PowerBI, Bloomberg Terminal  
+**F1 Pit Stop Strategy Simulator** | Python, Streamlit, FastF1, Plotly  
+- Built race strategy simulator incorporating tyre degradation, weather and safety car scenarios
+
+**Predictive Maintenance Tracker** | Python, JavaScript, HTML, CSS  
+- Forecast equipment failures, downtime and maintenance cost through predictive models
+
+**Pairs Trading & Portfolio Optimisation** | Python, Flask, Pandas, NumPy  
+- Developed statistical arbitrage strategies with portfolio optimisation frameworks
+
+**Human-Powered Submarine (UCL Project Manager)** | MATLAB, Fusion 360, ANSYS  
+- Led 20+ member engineering team across design, testing and sponsor relations
+
+**Topology-Optimised Orthopaedic Implants** | ABAQUS, ANSYS, Python  
+- Designed lightweight lattice implant structures with improved mechanical performance
+
+**NASA C-MAPSS Jet Engine Prognostics** | Python, scikit-learn  
+- Built time-series models to predict engine Remaining Useful Life
 
 ---
 
-> “Curiosity is the engine of achievement.” 🚀
+## Skills
+
+**Programming:** Python, SQL, MATLAB, JavaScript, HTML, CSS, Git  
+**Engineering:** CAD, FEA, CFD, Control Systems, Manufacturing Analytics  
+**Data & ML:** Machine Learning, Regression, Classification, Clustering, Time-Series Forecasting, Feature Engineering  
+**Finance:** Financial Modelling, Backtesting, Power BI, Bloomberg Terminal, Excel  
+**Tools:** Flask, Dash, Streamlit, Pandas, NumPy, scikit-learn
