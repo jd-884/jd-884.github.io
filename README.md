@@ -1,6 +1,6 @@
 # Hi, I'm Jaash Dhoka
 
-Mechanical Engineering Student | Data Analytics | Quantitative Modelling | Engineering, Technology & Finance
+Mechanical Engineering Graduate | Data Analytics | Quantitative Modelling | Engineering, Technology & Finance
 
 📧 dhokajaash@gmail.com | 📞 +44 7876113214  
 [LinkedIn](https://www.linkedin.com/in/jaash-dhoka) | [GitHub](https://github.com/jd-884)
